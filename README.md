@@ -1,7 +1,32 @@
-# Session Expired — One Line
+# ⏰ Session Expired — One Line
 
-Entry for the make.fun bounty "Your Session Has Expired: The One-Line Version That Hurts".
+> **Your session has expired. Your password is still correct, your progress is still gone, and the website is pretending this is your fault.**
 
-`main.py` writes one line (136 characters) to `/output/entry.txt`:
+An entry for the make.fun bounty **“Your Session Has Expired: The One-Line Version That Hurts”** — one line, at most 199 characters, funny and painful.
 
-> Your session has expired. Your password is still correct, your progress is still gone, and the website is pretending this is your fault.
+## The line
+
+| | |
+|---|---|
+| **Characters** | 136 / 199 |
+| **Entry fee** | Free |
+| **Prize** | $10 across the top 5 places |
+
+## How it works
+
+`main.py` writes the line to `/output/entry.txt`:
+
+```bash
+python3 main.py
+cat /output/entry.txt
+```
+
+## Files
+
+- `main.py` — the entry program
+- `README.md` — this page
+- `LICENSE` — MIT
+
+## Author
+
+[@xin-rui-wang](https://make.fun) · [xinrui-0513](https://github.com/xinrui-0513)

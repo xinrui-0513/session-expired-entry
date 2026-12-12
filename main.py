@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Session Expired entry: writes one line to /output/entry.txt (max 199 chars)."""
 import os
-NOTE = "Your session has expired. Your password is still correct, your progress is still gone, and the website is pretending this is your fault."
+NOTE = "Session expired: your work is deleted, your password still works, and somehow this is called security."
 assert len(NOTE) <= 199, "entry must be at most 199 characters"
 assert "\n" not in NOTE.strip(), "entry must be a single line"
+assert "security" in NOTE, "entry must land the security joke"
 def main():
     out = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)

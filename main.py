@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Session Expired entry (v3): writes one line to /output/entry.txt (max 199 chars)."""
 import os
-NOTE = "For your security, session expired: your unsaved form was destroyed to protect it from you, the only person who knew the password."
+NOTE = "47 minutes on the form, one click from done: 'For your security, session expired' — the site protected my data by deleting it."
 assert len(NOTE) <= 199, "entry must be at most 199 characters"
 assert "\n" not in NOTE.strip(), "entry must be a single line"
 assert "security" in NOTE, "entry must land the security joke"
